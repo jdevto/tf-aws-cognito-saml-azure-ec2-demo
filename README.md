@@ -1,6 +1,6 @@
 # AWS Cognito SAML Azure AD Integration with EC2 and ALB
 
-This Terraform module creates a complete infrastructure setup for AWS Cognito with Azure AD SAML integration, including networking, compute, and load balancing with authentication.
+This Terraform demo creates a complete infrastructure setup for AWS Cognito with Azure AD SAML integration, including networking, compute, and load balancing with authentication. This is a demonstration project showing how to integrate AWS Cognito with Azure AD using SAML authentication behind an Application Load Balancer.
 
 ## Architecture
 
